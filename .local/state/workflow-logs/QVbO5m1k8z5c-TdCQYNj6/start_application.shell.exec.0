@@ -1,0 +1,116 @@
+[1G[0K⠙[1G[0K
+> rest-express@1.0.0 dev
+> NODE_ENV=development tsx server/index.ts
+
+[1G[0K⠙[1G[0KInitializing Stripe schema...
+11:56:32 PM [express] serving on port 5000
+Stripe schema ready
+{ autoExpandLists: [90mundefined[39m, stripeApiVersion: [90mundefined[39m } StripeSync initialized
+Browserslist: browsers data (caniuse-lite) is 7 months old. Please run:
+  npx update-browserslist-db@latest
+  Why you should do it regularly: https://github.com/browserslist/update-db#readme
+Webhook configured: https://f33ca50f-090a-443e-b778-bb9a77109b88-00-ulcsnhw2zntl.worf.replit.dev/api/stripe/webhook
+Stripe data synced
+
+A PostCSS plugin did not pass the `from` option to `postcss.parse`. This may cause imported assets to be incorrectly transformed. If you've recently added a PostCSS plugin that raised this warning, please contact the package author to fix the issue.
+11:56:38 PM [express] GET /api/auth/user 401 in 2ms :: {"message":"Unauthorized"}
+11:56:44 PM [express] POST /api/auth/login 401 in 20ms :: {"message":"Email ou senha incorretos"}
+11:56:47 PM [express] POST /api/auth/login 401 in 2ms :: {"message":"Email ou senha incorretos"}
+11:56:48 PM [express] POST /api/auth/login 401 in 2ms :: {"message":"Email ou senha incorretos"}
+11:57:04 PM [express] POST /api/auth/register 201 in 131ms :: {"id":"2cbd054c-5d9e-4ec1-ac83-f7708fe9baa9","email":"vamoscomtudo913@gmail","firstName":"andre","lastName":"george","profileImageUrl":null,"stripeCustomerId":null,"stripeSubscriptionId":null,"createdAt":"2026-05-05T23:57:04.353Z","updatedAt":"2026-05-05T23:57:04.353Z"}
+11:57:04 PM [express] GET /api/dashboard 200 in 26ms :: {"todayAppointments":0,"todayRevenue":"0.00","monthRevenue":"0.00","totalClients":0,"upcomingAppointments":[],"weeklyRevenue":[{"day":"Qua","revenue":0},{"day":"Qui","revenue":0},{"day":"Sex","revenue":0},{"day":"Sab","revenue":0},{"day":"Dom","revenue":0},{"day":"Seg","revenue":0},{"day":"Ter","revenue":0}],"topProfessionals":[]}
+12:09:10 AM [express] GET /api/auth/user 200 in 197ms :: {"id":"2cbd054c-5d9e-4ec1-ac83-f7708fe9baa9","email":"vamoscomtudo913@gmail","firstName":"andre","lastName":"george","profileImageUrl":null,"stripeCustomerId":null,"stripeSubscriptionId":null,"createdAt":"2026-05-05T23:57:04.353Z","updatedAt":"2026-05-05T23:57:04.353Z"}
+12:09:10 AM [express] GET /api/professionals 200 in 202ms :: []
+12:09:10 AM [express] GET /api/appointments 200 in 199ms :: []
+12:09:10 AM [express] GET /api/services 200 in 210ms :: []
+12:09:10 AM [express] GET /api/clients 200 in 208ms :: []
+12:09:12 AM [express] GET /api/professional-stats 200 in 9ms :: []
+12:09:13 AM [express] GET /api/payments 200 in 66ms :: []
+12:09:13 AM [express] GET /api/reports 200 in 70ms :: {"todayRevenue":"0.00","monthRevenue":"0.00","monthExpenses":"0.00","monthProfit":"0.00","popularServices":[],"methodBreakdown":{}}
+12:09:13 AM [express] GET /api/expenses 200 in 7ms :: []
+12:09:14 AM [express] GET /api/stripe/subscription 200 in 52ms :: {"subscription":null}
+12:09:14 AM [express] GET /api/stripe/products 200 in 372ms :: [{"id":"prod_U09fXGUaTinnss","name":"Gratuito","description":"Plano basico para comecar. Ideal para profissionais autonomos.","metadata":{"tier":"free","order":"1","features":"[\"Ate 30 clientes\",\"Ate 50 agendamentos/mes\",\"1 profissional\",\"Link de agendamento online\"]"},"prices":[{"id":"price_1T29LqAHe6YnjEhulqrgwP7a","unitAmount":0,"currency":"brl","recurring":{"meter":null,"interval":"month","usage_type":"licensed","interval_count":1,"trial_period_days":null}}]},{"id":"prod_U09fDZEv7jMg91","name":"Profissional","description":"Para saloes em crescimento. Recursos completos de gestao.","metadata":{"tier":"pro","order":"2","popular":"true","features":"[\"Clientes ilimitados\",\"Agendamentos ilimitados\",\"Ate 5 profissionais\",\"Relatorios financeiros\",\"Controle de despesas\",\"Integracao WhatsApp\",\"Link de agendamento online\"]"},"prices":[{"id":"price_1T29LrAHe6YnjEhu30Qrl5Bl","unitAmount":4990,"currency":"brl","recurring":{"meter":null,"interval":"month","usage_type":"licensed","interval_count":1,"trial_period_days":null}},{"id":"price_1T29LrAHe6YnjEhujQ0vJbDE","unitAmount":47900,"currency":"brl","recurring":{"meter":null,"interval":"year","usage_type":"licensed","interval_count":1,"trial_period_days":null}}]},{"id":"prod_U09fyWpK6W1AWG","name":"Premium","description":"Para studios e redes. Todos os recursos sem limites.","metadata":{"tier":"premium","order":"3","features":"[\"Tudo do Profissional\",\"Profissionais ilimitados\",\"Relatorios avancados\",\"Exportacao de dados\",\"Suporte prioritario\",\"Multi-unidades (em breve)\"]"},"prices":[{"id":"price_1T29LsAHe6YnjEhuZsiAWBfr","unitAmount":9990,"currency":"brl","recurring":{"meter":null,"interval":"month","usage_type":"licensed","interval_count":1,"trial_period_days":null}},{"id":"price_1T29LsAHe6YnjEhuxYez3dDL","unitAmount":95900,"currency":"brl","recurring":{"meter":null,"interval":"year","usage_type":"licensed","interval_count":1,"trial_period_days":null}}]}]
+Checkout error: StripeInvalidRequestError: Invalid email address: vamoscomtudo913@gmail
+    at generateV1Error [90m(file:///home/runner/workspace/[39mnode_modules/[4mstripe[24m/esm/Error.js:8:20[90m)[39m
+    at res.toJSON.then.StripeAPIError.message [90m(file:///home/runner/workspace/[39mnode_modules/[4mstripe[24m/esm/RequestSender.js:111:31[90m)[39m
+[90m    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)[39m {
+  type: [32m'StripeInvalidRequestError'[39m,
+  raw: {
+    code: [32m'email_invalid'[39m,
+    doc_url: [32m'https://stripe.com/docs/error-codes/email-invalid'[39m,
+    message: [32m'Invalid email address: vamoscomtudo913@gmail'[39m,
+    param: [32m'email'[39m,
+    request_log_url: [32m'https://dashboard.stripe.com/acct_1T1Tn3AHe6YnjEhu/test/workbench/logs?object=req_66dex1OPKGy19B'[39m,
+    type: [32m'invalid_request_error'[39m,
+    headers: {
+      server: [32m'nginx'[39m,
+      date: [32m'Wed, 06 May 2026 00:09:22 GMT'[39m,
+      [32m'content-type'[39m: [32m'application/json'[39m,
+      [32m'content-length'[39m: [32m'362'[39m,
+      connection: [32m'keep-alive'[39m,
+      [32m'access-control-allow-credentials'[39m: [32m'true'[39m,
+      [32m'access-control-allow-methods'[39m: [32m'GET, HEAD, PUT, PATCH, POST, DELETE'[39m,
+      [32m'access-control-allow-origin'[39m: [32m'*'[39m,
+      [32m'access-control-expose-headers'[39m: [32m'Request-Id, Stripe-Manage-Version, Stripe-Should-Retry, X-Stripe-External-Auth-Required, X-Stripe-Privileged-Session-Required'[39m,
+      [32m'access-control-max-age'[39m: [32m'300'[39m,
+      [32m'cache-control'[39m: [32m'no-cache, no-store'[39m,
+      [32m'content-security-policy'[39m: [32m"base-uri 'none'; default-src 'none'; form-action 'none'; frame-ancestors 'none'; img-src 'self'; script-src 'self' 'report-sample'; style-src 'self'; worker-src 'none'; upgrade-insecure-requests; report-uri https://q.stripe.com/csp-violation?q=cdrNCg21jWwxhWoJcQ0cYuCLQvn8H8vy2bIdvUhzva_rYz64hvWjApXXEcmHeEYVVpBxnT1_jJ7hApNq"[39m,
+      [32m'idempotency-key'[39m: [32m'stripe-node-retry-a8dce159-0e5e-4bed-a72f-c4a2e9b64f7a'[39m,
+      [32m'original-request'[39m: [32m'req_66dex1OPKGy19B'[39m,
+      [32m'report-to'[39m: [32m'{"group":"csp","max_age":8640,"endpoints":[{"url":"https://q.stripe.com/csp-report-v2?q=cdrNCg21jWwxhWoJcQ0cYuCLQvn8H8vy2bIdvUhzva_rYz64hvWjApXXEcmHeEYVVpBxnT1_jJ7hApNq&t=1"}],"include_subdomains":true}'[39m,
+      [32m'reporting-endpoints'[39m: [32m'csp="https://q.stripe.com/csp-report-v2?q=cdrNCg21jWwxhWoJcQ0cYuCLQvn8H8vy2bIdvUhzva_rYz64hvWjApXXEcmHeEYVVpBxnT1_jJ7hApNq&t=1"'[39m,
+      [32m'request-id'[39m: [32m'req_66dex1OPKGy19B'[39m,
+      [32m'stripe-should-retry'[39m: [32m'false'[39m,
+      [32m'stripe-version'[39m: [32m'2025-08-27.basil'[39m,
+      vary: [32m'Origin'[39m,
+      [32m'x-stripe-priority-routing-enabled'[39m: [32m'true'[39m,
+      [32m'x-stripe-routing-context-priority-tier'[39m: [32m'api-testmode'[39m,
+      [32m'x-wc'[39m: [32m'3c3'[39m,
+      [32m'strict-transport-security'[39m: [32m'max-age=63072000; includeSubDomains; preload'[39m
+    },
+    statusCode: [33m400[39m,
+    requestId: [32m'req_66dex1OPKGy19B'[39m
+  },
+  rawType: [32m'invalid_request_error'[39m,
+  code: [32m'email_invalid'[39m,
+  doc_url: [32m'https://stripe.com/docs/error-codes/email-invalid'[39m,
+  param: [32m'email'[39m,
+  detail: [90mundefined[39m,
+  headers: {
+    server: [32m'nginx'[39m,
+    date: [32m'Wed, 06 May 2026 00:09:22 GMT'[39m,
+    [32m'content-type'[39m: [32m'application/json'[39m,
+    [32m'content-length'[39m: [32m'362'[39m,
+    connection: [32m'keep-alive'[39m,
+    [32m'access-control-allow-credentials'[39m: [32m'true'[39m,
+    [32m'access-control-allow-methods'[39m: [32m'GET, HEAD, PUT, PATCH, POST, DELETE'[39m,
+    [32m'access-control-allow-origin'[39m: [32m'*'[39m,
+    [32m'access-control-expose-headers'[39m: [32m'Request-Id, Stripe-Manage-Version, Stripe-Should-Retry, X-Stripe-External-Auth-Required, X-Stripe-Privileged-Session-Required'[39m,
+    [32m'access-control-max-age'[39m: [32m'300'[39m,
+    [32m'cache-control'[39m: [32m'no-cache, no-store'[39m,
+    [32m'content-security-policy'[39m: [32m"base-uri 'none'; default-src 'none'; form-action 'none'; frame-ancestors 'none'; img-src 'self'; script-src 'self' 'report-sample'; style-src 'self'; worker-src 'none'; upgrade-insecure-requests; report-uri https://q.stripe.com/csp-violation?q=cdrNCg21jWwxhWoJcQ0cYuCLQvn8H8vy2bIdvUhzva_rYz64hvWjApXXEcmHeEYVVpBxnT1_jJ7hApNq"[39m,
+    [32m'idempotency-key'[39m: [32m'stripe-node-retry-a8dce159-0e5e-4bed-a72f-c4a2e9b64f7a'[39m,
+    [32m'original-request'[39m: [32m'req_66dex1OPKGy19B'[39m,
+    [32m'report-to'[39m: [32m'{"group":"csp","max_age":8640,"endpoints":[{"url":"https://q.stripe.com/csp-report-v2?q=cdrNCg21jWwxhWoJcQ0cYuCLQvn8H8vy2bIdvUhzva_rYz64hvWjApXXEcmHeEYVVpBxnT1_jJ7hApNq&t=1"}],"include_subdomains":true}'[39m,
+    [32m'reporting-endpoints'[39m: [32m'csp="https://q.stripe.com/csp-report-v2?q=cdrNCg21jWwxhWoJcQ0cYuCLQvn8H8vy2bIdvUhzva_rYz64hvWjApXXEcmHeEYVVpBxnT1_jJ7hApNq&t=1"'[39m,
+    [32m'request-id'[39m: [32m'req_66dex1OPKGy19B'[39m,
+    [32m'stripe-should-retry'[39m: [32m'false'[39m,
+    [32m'stripe-version'[39m: [32m'2025-08-27.basil'[39m,
+    vary: [32m'Origin'[39m,
+    [32m'x-stripe-priority-routing-enabled'[39m: [32m'true'[39m,
+    [32m'x-stripe-routing-context-priority-tier'[39m: [32m'api-testmode'[39m,
+    [32m'x-wc'[39m: [32m'3c3'[39m,
+    [32m'strict-transport-security'[39m: [32m'max-age=63072000; includeSubDomains; preload'[39m
+  },
+  requestId: [32m'req_66dex1OPKGy19B'[39m,
+  statusCode: [33m400[39m,
+  userMessage: [90mundefined[39m,
+  charge: [90mundefined[39m,
+  decline_code: [90mundefined[39m,
+  payment_intent: [90mundefined[39m,
+  payment_method: [90mundefined[39m,
+  payment_method_type: [90mundefined[39m,
+  setup_intent: [90mundefined[39m,
+  source: [90mundefined[39m
+}
+12:09:22 AM [express] POST /api/stripe/checkout 500 in 1332ms :: {"message":"Failed to create checkout session"}
